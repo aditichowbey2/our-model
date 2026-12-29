@@ -1,0 +1,11 @@
+output/
+output_test/
+input/
+input_test/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+*.zip
