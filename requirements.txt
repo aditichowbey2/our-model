@@ -1,0 +1,20 @@
+# Python 3.11 or newer. run.bat and run.sh install everything, also the PyTorch version that fits the graphics card.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26; platform_system != "Windows"
+numpy>=2.0; platform_system == "Windows"
+pandas>=2.1
+pyarrow>=14
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.8
+numba>=0.59
+networkx>=3.1
+requests>=2.31
+pillow>=10
+sentence-transformers>=2.7
+spacy>=3.7
+keybert==0.8.4
+vaderSentiment==3.3.2
+textstat==0.7.4
+torch_geometric==2.8.1
